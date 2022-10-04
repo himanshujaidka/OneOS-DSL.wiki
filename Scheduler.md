@@ -32,8 +32,10 @@
 
 * Here again 4 cases might be arise:
      
-                  > if none of the present in the node in that remaining range, then select the next highest number in the node and push 
-                    it down into the runtime having memory > 
+                  > if none of the node present in that remaining range, then select the next highest number in the node and push 
+                    it down into the runtime having memory >= selected node
+
+                  > if there are small multiple nodes present in the global queue and making the sum <= memory of remaining runtimes
  
  
 
