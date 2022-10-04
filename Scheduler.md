@@ -13,15 +13,15 @@
 * In first step we have taken 2 runtimes, label them as one and two and alot them memory, in sorted way. Each runtime has its own private queue and have same alloted memory as of runtime. 
 * First our algorithm sort the global queue, here our sorted queue is [10, 25, 50, 70] then it selects the highest memory consumption node and check whether we have that much amount of memory available in any of our available runtimes, I am discussing all four cases here which may be arise:
 
-                 > if no runtime available then simply show message "Sorry we don't have available resource in our runtime.
+> if no runtime available then simply show message "Sorry we don't have available resource in our runtime.
 
-                 > if runtime A memory > node's memory, then assign it to runtime A
+> if runtime A memory > node's memory, then assign it to runtime A
   
-                 > if runtime B memory > node's memory, then assign it to runtime B
+> if runtime B memory > node's memory, then assign it to runtime B
      
-                 > if runtime A memory = runtime B memory, then select according to label and remember it
+> if runtime A memory = runtime B memory, then select according to label and remember it
 
-                 > in this example runtime B is selected because it satisfying all the conditions
+> in this example runtime B is selected because it satisfying all the conditions
 
 * After selecting remember the runtime, because in same runtime we need to add more suitable nodes
 
@@ -32,10 +32,9 @@
 
 * Here again 4 cases might be arise:
      
-                  > if none of the node present in that remaining range, then select the next highest number in the node and push 
-                    it down into the runtime having memory >= selected node
+> if none of the node present in that remaining range, then select the next highest number in the node and push it down into the runtime having memory >= selected node
 
-                  > if there are small multiple nodes present in the global queue and making the sum <= memory of remaining runtimes
+> if there are small multiple nodes present in the global queue and making the sum <= memory of remaining runtimes
  
  
 
